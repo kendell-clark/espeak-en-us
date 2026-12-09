@@ -1,3 +1,4 @@
+clamtk clam tk $text
 createrepo create repo $text
 keyd key d $text $only
 Kahananui k@h'0n@nu:i
