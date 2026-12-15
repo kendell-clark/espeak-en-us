@@ -1,3 +1,4 @@
+reloqc reloq c $text
 clamtk clam tk $text
 createrepo create repo $text
 keyd key d $text $only
@@ -18029,7 +18030,6 @@ summae	'sU,maI
 batophobe	'bat2@,foUb
 trichloride	,t2raI'klO:,raId
 prosciutti	,proU'Su:t2i:
-addon	'at2,A:n
 epeirogeny	,E,paI'rA:dZ@ni:
 kawais	k@'waIz
 gumshoed	'gVm,Su:d
