@@ -1,3 +1,4 @@
+kscreen k screen $text
 reloqc reloq c $text
 clamtk clam tk $text
 createrepo create repo $text
